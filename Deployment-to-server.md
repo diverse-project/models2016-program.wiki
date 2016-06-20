@@ -3,7 +3,7 @@
 cd server
 activator dist
 cd ..
-sudo docker build -t gbecan/models2016-program
+sudo docker build -t gbecan/models2016-program .
 sudo docker push gbecan/models2016-program
 ```
 
