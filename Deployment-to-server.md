@@ -1,5 +1,3 @@
-#Deployment to server
-
 ## Create the docker image
 ```
 cd server
