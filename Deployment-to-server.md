@@ -9,8 +9,8 @@ sudo docker push gbecan/models2016-program
 
 ## Deploy to server
 ```
-ssh atmosphere@atmosphere
-cd models2016
+ssh root@models16
+cd /var/models2016
 sudo ./update.sh
 ```
 
