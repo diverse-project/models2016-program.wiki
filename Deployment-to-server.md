@@ -11,13 +11,13 @@ sudo docker push gbecan/models2016-program
 ```
 ssh root@models16
 cd /var/models2016
-sudo ./update.sh
+./update.sh
 ```
 
 The script displays the internal address of the container.
 We now have to update the nginx configuration.
 
 ```
-sudo nano /etc/nginx/sites-enabled/models2016-program
-sudo nginx -s reload
+nano /etc/nginx/sites-enabled/models2016-program
+nginx -s reload
 ```
